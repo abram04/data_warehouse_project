@@ -114,3 +114,4 @@ EXCEPTION
         RAISE;
 END;
 $$;
+CALL bronze.load_bronze();
