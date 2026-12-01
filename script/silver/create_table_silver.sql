@@ -8,6 +8,7 @@
               sales dates are DATE, not INT).
       - Bronze metadata columns (_load_id, _source_file, _ingested_at) are not carried over.
       - dwh_create_date = time the row was written to silver.
+      - invalid dates (0 or not 8 digits) are set to NULL
 
     No PK/FK yet: they will be added once cleaning is finished.
 
